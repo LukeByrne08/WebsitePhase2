@@ -1,0 +1,519 @@
+
+/* Removes default spacing from the page */
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+/* Creates the animated pastel background */
+.background {
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #FFF0B3,
+        #FFBFD9,
+        #BDEBFF,
+        #D8F3DC,
+        #FFF0B3
+    );
+
+    background-size: 400% 400%;
+    background-repeat: no-repeat;
+    animation: pastelBackground 10s ease-in-out infinite;
+}
+
+/* Moves the background colours around */
+@keyframes pastelBackground {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    25% {
+        background-position: 100% 0%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    75% {
+        background-position: 0% 100%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Controls the size and position of the top image */
+.background-img {
+    width: 230px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    top: 20px;
+}
+
+/* Controls the main content of the website */
+#container {
+    width: 75%;
+    max-width: 1100px;
+    margin: auto;
+    margin-top: -50px;
+    color: #76596B;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* Styles the main heading */
+.heading {
+    position: relative;
+    padding: 20px;
+    background: linear-gradient(135deg, #ABE7FF, #D8F3FF);
+    color: #66899C;
+    border: 3px solid white;
+    border-radius: 25px;
+    font-family: monospace;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+
+    box-shadow: 0 6px 0 #A7D5E8,
+                0 10px 20px rgba(100, 150, 180, 0.15);
+}
+
+/* Positions the small image inside the heading */
+.heading img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    position: absolute;
+    bottom: 1px;
+    right: 5px;
+}
+
+/* Creates the white boxes used for the page content */
+.text-box {
+    padding: 25px;
+    margin: 25px 0;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    border: 3px solid white;
+    border-radius: 25px;
+
+    font-size: 19px;
+    font-family: monospace;
+    color: #76596B;
+
+    box-shadow: 0 6px 0 #F2C8DA,
+                0 10px 20px rgba(180, 120, 150, 0.12);
+
+    transition: 0.3s ease;
+}
+
+/* Moves the content box slightly when hovered over */
+.text-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 0 #F2C8DA,
+                0 14px 22px rgba(180, 120, 150, 0.18);
+}
+
+/* Changes the alignment and spacing of paragraphs */
+.text-box p {
+    text-align: left;
+    max-width: 900px;
+    margin: 15px auto;
+    line-height: 1.6;
+}
+
+/* Styles the headings inside content boxes */
+.text-box h1 {
+    font-size: 25px;
+    text-align: center;
+    color: #C77D9E;
+    text-shadow: 2px 2px #FFE1ED;
+}
+
+/* Basic footer styling */
+.footer {
+    padding: 10px;
+    border: 3px solid rgb(166, 166, 166);
+    border-radius: 20px;
+    font-size: 20px;
+    font-family: monospace;
+    background-color: rgb(255, 209, 231);
+}
+
+/* Adds a shadow to the main website sections */
+.heading, .text-box, .footer {
+    box-shadow: 6px 7px 0px rgba(140, 113, 128, 0.25);
+}
+
+/* Adds spacing around paragraphs in the heading */
+.heading p {
+    margin: 10px;
+}
+
+/* Changes the appearance of smaller heading text */
+.heading span {
+    font-size: 15px;
+    display: block;
+    padding-bottom: 10px;
+}
+
+/* Makes the heading image float up and down */
+.heading img {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Controls the floating animation */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Styles the footer with a pastel gradient */
+.footer {
+    padding: 18px;
+    border: 3px solid white;
+    border-radius: 22px;
+    font-size: 16px;
+    font-family: monospace;
+    background: linear-gradient(135deg, #FFD1E7, #FFF0F5);
+    box-shadow: 0 5px 0 #E8AFCB;
+}
+
+/* Changes footer link colour when hovered over */
+.footer a:hover {
+    color: #ff8fbd;
+    text-decoration: underline;
+}
+
+/* Arranges the navigation links in the centre */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px;
+    background: rgba(255, 209, 231, 0.9);
+    border: 3px solid white;
+    border-radius: 22px;
+    box-shadow: 0 5px 0 #E8AFCB;
+}
+
+/* Styles the navigation buttons */
+.navbar a {
+    text-decoration: none;
+    color: #76596B;
+    background: white;
+    padding: 12px 17px;
+    border-radius: 18px;
+    border: 2px solid #F7D6E5;
+    font-family: monospace;
+    font-weight: bold;
+    transition: all 0.25s ease;
+}
+
+/* Adds an animation when hovering over navigation links */
+.navbar a:hover {
+    background: #D8F3DC;
+    transform: translateY(-4px) rotate(-2deg);
+    box-shadow: 0 4px 8px rgba(180, 120, 150, 0.2);
+}
+
+/* Highlights the page currently being viewed */
+.navbar a.active {
+    background: #ABE7FF;
+    border-color: white;
+    color: #66899C;
+}
+
+/* Styles the date displayed on the website */
+.date {
+    display: inline-block;
+
+    background: linear-gradient(135deg, #D8F3DC, #E9FFE9);
+    color: #71866B;
+
+    padding: 10px 18px;
+    border-radius: 20px;
+
+    border: 2px solid white;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    box-shadow: 0 3px 0 #B9D9BD;
+}
+
+/* Removes default bullet points and styles the list items */
+.text-box li {
+    list-style: none;
+    background-color: rgb(216, 243, 220);
+    border: 2px solid #B58C9D;
+    border-radius: 15px;
+    padding: 12px;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+/* Changes the list item appearance when hovered over */
+.text-box li:hover {
+    background-color: #FFD1E7;
+    transform: translateX(5px);
+}
+
+/* Adds a flower symbol before each list item */
+.text-box li::before {
+    content: "✿";
+    color: #B58C9D;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Allows tables to scroll horizontally if they become too wide */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px auto;
+    border-radius: 18px;
+}
+
+/* Styles the main tables */
+.table {
+    width: 100%;
+    max-width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+
+    background: #FFF9F0;
+    border: 3px solid #FFBFD9;
+    border-radius: 18px;
+
+    box-shadow: 0 5px 12px rgba(255, 150, 190, 0.2);
+    font-family: "Comic Sans MS", cursive;
+}
+
+/* Adds spacing and aligns the table content */
+th, td {
+    padding: 13px;
+    text-align: center;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+/* Styles the table headings */
+th {
+    background: #FFBFD9;
+    color: #87566B;
+    padding: 15px;
+
+    font-size: 17px;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #F5A9C9;
+}
+
+/* Styles the information inside table cells */
+td {
+    padding: 13px;
+    text-align: center;
+    color: #77616B;
+    border-bottom: 1px solid #FAD8E6;
+}
+
+/* Gives even table rows a light pink background */
+tr:nth-child(even) td {
+    background: #FFF0F5;
+}
+
+/* Gives odd table rows a slightly different background */
+tr:nth-child(odd) td {
+    background: #FFFBF5;
+}
+
+/* Changes the row colour when the mouse hovers over it */
+tbody tr:hover td {
+    background: #E5F5FF;
+    transition: 0.25s ease;
+}
+
+/* Removes the bottom border from the last row */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Adds a floating animation to tables */
+table {
+    animation: floatTable 3s ease-in-out infinite;
+}
+
+/* Adds different coloured borders to fact boxes */
+.fact-pink {
+    border-left: 8px solid #FFBFD9;
+}
+
+.fact-blue {
+    border-left: 8px solid #ABE7FF;
+}
+
+.fact-green {
+    border-left: 8px solid #D8F3DC;
+}
+
+.fact-yellow {
+    border-left: 8px solid #FFF0B3;
+}
+
+/* Makes the page scroll smoothly when using navigation links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Controls the table floating animation */
+@keyframes floatTable {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+/* Makes content boxes fade in when the page loads */
+.text-box {
+    animation: fadeIn 0.8s ease;
+}
+
+/* Styles the hover to reveal message */
+.hover-hint {
+    display: inline-block;
+    background: #F2C8DA;
+    color: #ffffff;
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 3px 0 #F2C8DA;
+    transition: 0.3s ease;
+}
+
+/* Hides the answer */
+.quiz-box .answer {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    text-align: center;
+    font-weight: bold;
+    color: #C77D9E;
+}
+
+/* Hides the hover message */
+.quiz-box:hover .hover-hint {
+    display: none;
+}
+
+/* Reveals the answer */
+.quiz-box:hover .answer {
+    opacity: 1;
+    max-height: 100px;
+    margin-top: 20px;
+}
+
+/* Controls the fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Adjusts the website layout for smaller screens */
+@media screen and (max-width: 768px) {
+
+    /* Makes the main container wider on smaller screens */
+    #container {
+        width: 92%;
+    }
+
+    /* Reduces the heading size */
+    .heading {
+        font-size: 22px;
+    }
+
+    /* Makes the heading image smaller */
+    .heading img {
+        width: 65px;
+        height: 65px;
+    }
+
+    /* Reduces the content box spacing and text size */
+    .text-box {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    /* Reduces the size of content headings */
+    .text-box h1 {
+        font-size: 21px;
+    }
+
+    /* Reduces the spacing between navigation links */
+    .navbar {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    /* Makes navigation buttons smaller */
+    .navbar a {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    /* Adjusts table size for smaller screens */
+    .table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    /* Reduces table cell spacing */
+    th, td {
+        padding: 8px 5px;
+    }
+
+    /* Reduces the top image size */
+    .background-img {
+        width: 180px;
+        height: 160px;
+    }
+}
+
+/* Controls the size and appearance of character images */
+.character-img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;
+}
